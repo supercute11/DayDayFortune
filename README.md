@@ -1,0 +1,2 @@
+# DayDayFortune
+Fortune Telling
